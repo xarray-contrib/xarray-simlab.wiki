@@ -4,7 +4,7 @@
 
 - Provide a small framework for creating computational models (`Model` objects) that are built from
   collections of re-usable model components (`Process` subclasses). Each `Process` subclass:
-  - has a declarative interface that defines a set of variables (`Variable`, `ForeignVariable`, 
+  - has a declarative interface that consists of a set of variables (`Variable`, `ForeignVariable`, 
     `VariableList`, `VariableGroup` objects) as class attributes ;
   - implements specific methods like `.initialize()`, `.run_step()`, `.finalize_step()` and/or
     `finalize()`, which use/set values for the variables declared in the Process. 
