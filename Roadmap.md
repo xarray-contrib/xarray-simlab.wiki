@@ -32,4 +32,6 @@
   represents all combinations of model input values.
 - Provide a command-line interface to run models and also to automatically generate input files (use YAML,
   [toml](https://github.com/toml-lang/toml) or other formats).
+- Add a settings system, e.g., to enable/disable logging or display a progress bar, to enable/disable setting
+  default value when input is not provided, etc. Also provide a context manager.
 
