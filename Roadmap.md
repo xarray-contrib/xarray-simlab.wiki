@@ -22,7 +22,8 @@
 - For large simulations, save model outputs (snapshots) to disk as the simulation proceed and then return
   the new `Dataset` as an open file (currently all snapshots are kept in memory).
 - Add logging and progress status of a simulation. Maybe use the `logging` module (add a logger that can
-  be used in each process).
+  be used in each process). Allow users easily customizing what information is displayed as the simulation
+  proceed. 
 - Allow the processes in a `Model` to be run in parallel (using Dask?) at each time step during
   a simulation, and also during initialization and finalization. This should be quite straightforward
   as the processes in a `Model` and their inter-dependencies together form a Directed Acyclic Graph (DAG).
