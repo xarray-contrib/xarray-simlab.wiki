@@ -9,7 +9,7 @@
   - implements specific methods like `.initialize()`, `.run_step()`, `.finalize_step()` and/or
     `finalize()`, which use/set values for the variables declared in the Process. 
 
-- Provide an xarray extension (`Dataset.simlab` accessor) that allows:
+- Provide an xarray extension (`Dataset.xsimlab` accessor) that allows:
   - Adding new data variables and/or coordinates to a xarray `Dataset` as inputs and time steps
     of a given `Model` ;
   - Running the model with the `ds.simlab.run()` method, which returns a new Dataset with both model
@@ -29,7 +29,7 @@
   as the processes in a `Model` and their inter-dependencies together form a Directed Acyclic Graph (DAG).
 - Run multiple models in parallel (using dask?) with different model input values, using a single `Dataset`
   object (model inputs have dimensions). This may be simply achieved using a new method that might look like
-  `ds.simlab.run_multi('input_values_dim')` where `input_values_dim` is a multi-index dimension that
+  `ds.xsimlab.run_multi('input_values_dim')` where `input_values_dim` is a multi-index dimension that
   represents all combinations of model input values.
 - Provide a command-line interface to run models and also to automatically generate input files (use YAML,
   [toml](https://github.com/toml-lang/toml) or other formats).
