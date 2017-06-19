@@ -12,7 +12,7 @@
 - Provide an xarray extension (`Dataset.xsimlab` accessor) that allows:
   - Adding new data variables and/or coordinates to a xarray `Dataset` as inputs and time steps
     of a given `Model` ;
-  - Running the model with the `ds.simlab.run()` method, which returns a new Dataset with both model
+  - Running the model with the `ds.xsimlab.run()` method, which returns a new Dataset with both model
     input and output data.
 
 - Write tests and documentation. 
